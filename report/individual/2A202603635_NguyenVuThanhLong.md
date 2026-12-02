@@ -5,7 +5,7 @@
 - Họ và tên: Nguyễn Vũ Thanh Long
 - MSSV: 2A202603635
 - Link repo: https://github.com/nvl191/K5-L3B-Track3-Day18-NguyenVuThanhLong-2A202603635-MemorySystems4Agent
-- Commit code đã chạy: `[hash commit nộp bài]` — sau khi hoàn thành, tôi commit toàn bộ code, test, báo cáo và `lab/results/`, rồi chạy lại các lệnh bên dưới trên đúng commit này để log khớp với code nộp
+- Commit code đã chạy: `[3c73559]` — sau khi hoàn thành, tôi commit toàn bộ code, test, báo cáo và `lab/results/`, rồi chạy lại các lệnh bên dưới trên đúng commit này để log khớp với code nộp
 - Môi trường: macOS (Darwin arm64), Python 3.11.18, venv `.venv`, `pytest 8.4.2`, `tabulate 0.9.0`, `python-dotenv 1.0.1`. Chạy hoàn toàn offline, không API key.
 
 ```bash
