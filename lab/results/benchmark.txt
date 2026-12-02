@@ -1,0 +1,15 @@
+## Standard benchmark
+10 conversations, 101 turns, 14 recall questions (conversations.json)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 2837 | 11790 | 0.00 | 0.00 | 0 | 0 |
+| Advanced | 3021 | 26965 | 1.00 | 5.00 | 782 | 0 |
+
+## Long-context stress benchmark
+1 conversations, 16 turns, 3 recall questions (advanced_long_context.json)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---|---|---|---|---|---|
+| Baseline | 2774 | 22164 | 0.00 | 0.00 | 0 | 0 |
+| Advanced | 2897 | 9013 | 1.00 | 4.93 | 547 | 10 |
